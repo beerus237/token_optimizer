@@ -1,0 +1,13 @@
+{
+  "name": "token-manager",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "mcp:dev": "npm run dev -w packages/mcp-server"
+  }
+}

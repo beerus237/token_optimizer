@@ -1,0 +1,20 @@
+{
+  "name": "@token-manager/dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@token-manager/core": "*",
+    "autoprefixer": "^10.5.4",
+    "lucide-react": "^1.25.0",
+    "next": "^15.0.0",
+    "postcss": "^8.5.21",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.19"
+  }
+}

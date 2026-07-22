@@ -1,0 +1,8 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="96" fill="#1B2A4A"/>
+  <!-- chevrons pointant vers l'intérieur : symbolise la compression du contexte -->
+  <path d="M170 156 L246 256 L170 356" stroke="#F5F6F8" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M342 156 L266 256 L342 356" stroke="#F5F6F8" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- marqueur ambre : le "point" mesuré, signature de la jauge -->
+  <circle cx="256" cy="256" r="14" fill="#C88719"/>
+</svg>

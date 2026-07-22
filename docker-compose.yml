@@ -1,0 +1,18 @@
+services:
+  mcp-server:
+    build:
+      context: .
+      dockerfile: packages/mcp-server/Dockerfile
+    ports:
+      - "3333:3333"
+    environment:
+      - TOKEN_MANAGER_API_KEYS=${TOKEN_MANAGER_API_KEYS}
+    restart: unless-stopped
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: apps/dashboard/Dockerfile
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
